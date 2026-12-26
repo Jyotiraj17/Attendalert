@@ -393,13 +393,65 @@ Watch the project demo video on Google Drive: [AttendAlert Demo Video](https://d
 
 ## 13. AI-Assisted Development Experience
 
-_To be written: how AI tools helped with planning, debugging, and code improvement._
+AI-assisted development played an important role in the development of AttendAlert, helping improve development efficiency, code quality, debugging, and problem-solving.
+
+AI tools were used as development assistants throughout the project lifecycle, from planning and implementation to testing and documentation.
+
+Areas Where AI Assistance Was Used
+
+Project Planning: Assisted in organizing project requirements, defining application modules, and planning the frontend and backend architecture.
+
+Code Development: Helped with implementing frontend components, backend APIs, authentication workflows, and database operations.
+
+Debugging & Error Resolution: Assisted in identifying and resolving issues related to MongoDB connectivity, API failures, authentication, and email notifications.
+
+UI/UX Improvements: Helped improve dashboard layouts, form validation, responsiveness, and user experience.
+
+Authentication & Security: Assisted in implementing role-based access control for Admin, Teacher, and Student accounts.
+
+Email Integration: Assisted in configuring Gmail SMTP with Nodemailer to replace MSG91-based SMS notifications.
+
+Documentation: Helped prepare technical documentation, project descriptions, and the GitHub README.
+
+AI tools were used as supporting development assistants. All generated suggestions and code changes were reviewed, tested, and integrated into the project based on the application's actual requirements.
 
 ---
 
 ## 14. Code0 VS Code Extension Usage
 
-_To be written: each task, what Code0 helped with, what you verified yourself, and the outcome._
+The Code0 VS Code extension was utilized as part of the AI-assisted development workflow to support coding activities and improve productivity within the development environment.
+
+Development Activities
+
+Assisted with understanding existing project code and structure.
+
+Supported code generation and implementation of application features.
+
+Helped identify potential errors and suggest debugging approaches.
+
+Assisted in improving code readability and maintainability.
+
+Supported modifications to existing frontend and backend modules.
+
+Helped accelerate repetitive development tasks.
+
+Project Implementation Areas
+
+Code0-assisted development activities were focused on:
+
+Frontend development using HTML, CSS, and JavaScript.
+
+Backend development using Node.js and Express.js.
+
+MongoDB database integration.
+
+Role-based authentication and authorization.
+
+Attendance management and reporting.
+
+Email notification integration using Nodemailer.
+
+Project documentation and README preparation.
 
 ---
 
@@ -412,9 +464,3 @@ _To be written: each task, what Code0 helped with, what you verified yourself, a
 
 ---
 
-## 16. Author Information
-
-- **Project:** AttendAlert — Smart Tuition Attendance & Parent Notification System
-- **Author:** _Add your name here_
-- **GitHub:** _Add your GitHub profile URL here_
-- **Email:** _Add your contact email here_
