@@ -403,11 +403,23 @@ Areas Where AI Assistance Was Used
 - Email Integration: Configuring Gmail SMTP using Nodemailer.
 ## 14. Code0 VS Code Extension Usage
 
-Outcome: Developed a clearer understanding of the application's workflow and interaction between its major modules.
-Task 3: Code Review and Improvement Suggestions
-What Code0 helped with: Explored existing application code and identified potential improvements in validation, authentication, error handling, and notification management using the AI assistant.
-What I verified independently: Examined the suggested improvements against the existing implementation, including JWT authentication, role-based access control, and notification retry mechanisms.
-Outcome: Identified opportunities to improve code quality, security, reliability, and maintainability.
+### Task 1: Exploring Repository History Using Git Tree
+
+- **What Code0 helped with:** Used the Git Tree feature to visualize the repository's commit history, branches, and file changes.
+- **What I verified independently:** Reviewed commit details, tracked file modifications, and checked local and remote branches.
+- **Outcome:** Gained a better understanding of Git version control and the project's development history.
+
+### Task 2: Understanding Project Architecture
+
+- **What Code0 helped with:** Explored the project structure and assisted in understanding the application's architecture, major modules, and their interactions.
+- **What I verified independently:** Examined the existing source code and traced how different modules communicate and contribute to the overall application workflow.
+- **Outcome:** Developed a clearer understanding of the application's workflow and interaction between its major modules.
+
+### Task 3: Code Review and Improvement Suggestions
+
+- **What Code0 helped with:** Explored existing application code and identified potential improvements in validation, authentication, error handling, and notification management using the AI assistant.
+- **What I verified independently:** Examined the suggested improvements against the existing implementation, including JWT authentication, role-based access control, and notification retry mechanisms.
+- **Outcome:** Identified opportunities to improve code quality, security, reliability, and maintainability.
 
 ## 15. Future Enhancements
 
